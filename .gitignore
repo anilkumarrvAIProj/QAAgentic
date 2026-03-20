@@ -1,0 +1,52 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Virtual environments ────────────────────────────────
+venv/
+.venv/
+env/
+.env.local
+
+# ── Secrets — NEVER commit ──────────────────────────────
+.env
+backend/.env
+frontend/.env
+*.key
+*.pem
+*.p12
+
+# ── Node ────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# ── Logs ────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Docker ──────────────────────────────────────────────
+.docker/
+
+# ── IDEs ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
